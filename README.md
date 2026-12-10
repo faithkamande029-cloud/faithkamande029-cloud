@@ -51,8 +51,8 @@
 <br>
 -**[Garilm](https://github.com/faithkamande029-cloud/train-management-system)**: a train management system. I built the seat selector and trip views.
 
-<h2>Design</h2>
 -**[Figma design](https://www.figma.com/design/VdT0wOb4NT0DqR7Ov285Pr/Steepers-tea?node-id=0-1&t=sLxBYJmWox69faqO-1)**
+<br>
 ![Figma design frame](1.png)
 
 <h2 align="left">Get in touch</h2>
