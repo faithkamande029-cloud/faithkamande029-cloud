@@ -50,8 +50,11 @@
 -**[Farmart](https://github.com/ryanndigitalsolutionz/farmart/tree/order-backend)**: a livestock marketplace with M-Pesa checkout. I built the buyer flow: marketplace, wishlist, checkout and orders.
 <br>
 -**[Garilm](https://github.com/faithkamande029-cloud/train-management-system)**: a train management system. I built the seat selector and trip views.
+<br>
+-**[Figma design](https://www.figma.com/design/VdT0wOb4NT0DqR7Ov285Pr/Steepers-tea?node-id=0-1&t=sLxBYJmWox69faqO-1)**
 
 <h2 align="left">Get in touch</h2>
+
 
 📧 faithkamande029@gmail.com
 
